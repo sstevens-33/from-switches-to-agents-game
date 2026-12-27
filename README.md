@@ -10,5 +10,6 @@ A free puzzle game about how computers work. You start in a repair shop in 1937 
 - Best on a computer. On a phone, turn it sideways.
 - No account, and nothing is sent anywhere. Your game saves in your own browser. Use Export on the title screen to move it or back it up.
 - To play offline, use the download link on the title screen and open the file.
+- The readable source code is in [source](source).
 
 Built with Claude Opus.
